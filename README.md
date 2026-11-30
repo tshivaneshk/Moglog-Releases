@@ -23,9 +23,9 @@
 ## Download & Installation
 
 1. Navigate to the **[Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest)** page.
-2. Under the **Assets** section, download **`Moglog-v3.2.0.apk`**.
-3. Open the downloaded file on your Android device to install.
-   *(If prompted by Android security, grant permission to "Install unknown apps" for your browser or file manager).*
+2. Under the **Assets** section, download **`Moglog-v3.2.0.apk`** (Android) or **`Moglog-v3.2.0.ipa`** (iPhone via AltStore / SideStore).
+3. **Android:** Open the downloaded APK on your device to install *(grant permission to "Install unknown apps" if prompted)*.
+4. **iPhone:** Install via AltStore, SideStore, or Sideloadly, or add the auto-updating AltStore source at [`moglog-instructions.vercel.app/ios-install`](https://moglog-instructions.vercel.app/ios-install).
 
 ---
 
