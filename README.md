@@ -5,67 +5,100 @@
 </p>
 
 <p align="center">
-  <strong>A clean, private, and modern TV show tracking application for Android.</strong>
+  <strong>A fast, private, open-source TV show, K-drama &amp; anime tracker for Android, iOS, and Web.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%208.0+-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Platform: Android" />&nbsp;
-  <img src="https://img.shields.io/badge/Status-Stable-blue?style=flat-square" alt="Status: Stable" />&nbsp;
-  <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/tshivaneshk/Moglog-Releases?style=flat-square&amp;color=2ECC71&amp;label=Download%20APK" alt="Download APK" /></a>
+  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-3DDC84?style=flat-square" alt="Platforms" />&nbsp;
+  <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/tshivaneshk/Moglog-Releases?style=flat-square&amp;color=2ECC71&amp;label=Download" alt="Latest Release" /></a>&nbsp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT" /></a>&nbsp;
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-Policy-2E7D52?style=flat-square" alt="Security Policy" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://moglog-instructions.vercel.app/api/badge" height="28" alt="Total Downloads" /></a>
+  <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://moglog-instructions.vercel.app/api/badge" height="28" alt="Total Downloads" /></a>&nbsp;
+  <a href="https://github.com/sponsors/tshivaneshk"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" height="28" alt="GitHub Sponsors" /></a>&nbsp;
+  <a href="https://buymeacoffee.com/tshivaneshk"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=black" height="28" alt="Buy Me a Coffee" /></a>
 </p>
+
+---
+
+## Ecosystem & Downloads
+
+| Platform | How to Get It |
+| --- | --- |
+| **Android (APK)** | Download `Moglog-v3.2.0.apk` from [Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest) |
+| **iPhone / iPad (IPA)** | Download `Moglog-v3.2.0.ipa` or add AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
+| **Web Companion (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
+| **Browser Auto-Tracker** | [Moglog Companion MV3 Extension](https://github.com/tshivaneshk/moglog-web/tree/main/extension) |
+| **Open-Source Mobile Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) |
+| **Documentation & Guides** | [moglog-instructions.vercel.app](https://moglog-instructions.vercel.app) |
 
 ---
 
 ## Download & Installation
 
 1. Navigate to the **[Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest)** page.
-2. Under the **Assets** section, download **`Moglog-v3.2.0.apk`** (Android) or **`Moglog-v3.2.0.ipa`** (iPhone via AltStore / SideStore).
+2. Under **Assets**, download **`Moglog-v3.2.0.apk`** (Android) or **`Moglog-v3.2.0.ipa`** (iPhone via AltStore / SideStore).
 3. **Android:** Open the downloaded APK on your device to install *(grant permission to "Install unknown apps" if prompted)*.
 4. **iPhone:** Install via AltStore, SideStore, or Sideloadly, or add the auto-updating AltStore source at [`moglog-instructions.vercel.app/ios-install`](https://moglog-instructions.vercel.app/ios-install).
 
 ---
 
-## Features
+## Key Features
 
-* **Interactive Glance Home Widget**: Update episode watch counts directly from your home screen with quick increment/decrement controls and a continuous progress indicator.
-* **Custom Collection Shelves**: Categorize titles into custom collections (*Comfort Shows*, *Weekend Binge*, etc.) with long-press management.
-* **Top 4 All-Time Favorites**: Highlight your four favorite series on your personal profile pass.
-* **Moglog Wrapped & Binge Analytics**: Review comprehensive watch statistics, episode air-date schedules, and estimated completion times.
-* **Watch Circle & Social Sync**: Connect with friends through private invite codes to compare taste compatibility and view live watch progress.
-* **Offline-First Security**: Local database encryption via SQLCipher, customizable show privacy controls, and optional Google cloud backup.
+- **120 Hz Fluid UI & Adaptive Layouts:** OLED dark mode, crisp paper light mode, dynamic poster ambient tinting, and responsive layouts.
+- **Custom Collection Shelves & Top 4 Favorites:** Organize titles into custom shelves (*Comfort Shows*, *Weekend Binge*) and highlight your all-time Top 4 on your profile pass.
+- **Moglog Wrapped & Binge Analytics:** Comprehensive watch statistics, episode air-date schedules, and estimated completion times.
+- **Watch Circle & Bidirectional Cloud Sync:** Connect with friends via private invite codes, compare taste compatibility, and sync seamlessly across Android, iPhone, and Web.
+- **Offline-First Security:** 256-bit AES SQLCipher local encryption, hardware-backed credential storage, password-protected `.moglog` encrypted backups (`PBKDF2` + `AES-256-GCM`), and zero ad/tracker SDKs.
 
 ---
 
 ## TMDB API Key Setup
 
-Moglog is free, private, and ad-free. It connects directly to The Movie Database (TMDB) to retrieve verified show metadata, artwork, and broadcast schedules. To use the application, provide your free personal TMDB API key:
+Moglog is free, private, and ad-free. It connects directly to The Movie Database (TMDB) using your personal free API key:
 
-1. **Sign Up / Log In**: Visit [themoviedb.org](https://www.themoviedb.org/) and create a free account.
-2. **Access API Settings**: Click your profile icon in the upper-right corner $\rightarrow$ **Settings** $\rightarrow$ select **API** from the left navigation panel.
-3. **Generate Key**: Click **Create** $\rightarrow$ select **Developer** $\rightarrow$ accept the terms and provide basic application information *(e.g., Application Name: `Moglog`, Type: `Personal`)*.
-4. **Copy Credentials**: Copy your **API Read Access Token** or **API Key (v3)**.
-5. **Configure Moglog**: Open the app, paste the key when prompted, and select **Save**.
+1. **Sign Up / Log In:** Visit [themoviedb.org](https://www.themoviedb.org/) and create a free account.
+2. **Access API Settings:** Click your profile icon -> **Settings** -> **API**.
+3. **Generate Key:** Click **Create** -> **Developer** -> accept terms and fill in basic details *(e.g. App Name: `Moglog`, Type: `Personal`)*.
+4. **Copy Credentials:** Copy your **API Read Access Token** or **API Key (v3)**.
+5. **Configure Moglog:** Open the app, paste the key when prompted, and tap **Save**.
+
+Full visual walkthrough: [moglog-instructions.vercel.app/obtain-api-key](https://moglog-instructions.vercel.app/obtain-api-key).
 
 ---
 
-## Community & Support
+## Security & Verification
 
-* **Bug Reports**: To report an issue or unexpected behavior, open an issue via [GitHub Issues](https://github.com/tshivaneshk/Moglog-Releases/issues).
-* **Feedback & Feature Requests**: To suggest enhancements or discuss new capabilities, visit [GitHub Discussions](https://github.com/tshivaneshk/Moglog-Releases/discussions).
+- **Zero Telemetry & Open Source:** Inspect the full mobile source code in [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter).
+- **Verify Downloads & Report Vulnerabilities:** See [SECURITY.md](SECURITY.md) for SHA-256 checksum verification instructions and private security disclosure links.
+
+---
+
+## Support & Sponsor
+
+Moglog is built and maintained independently as a **100% free, ad-free, open-source project**. If Moglog has been useful to you, you can support ongoing development:
+
+- **GitHub Sponsors:** [github.com/sponsors/tshivaneshk](https://github.com/sponsors/tshivaneshk)
+- **Buy Me a Coffee:** [buymeacoffee.com/tshivaneshk](https://buymeacoffee.com/tshivaneshk)
+- **Ko-fi:** [ko-fi.com/tshivaneshk](https://ko-fi.com/tshivaneshk)
+
+---
+
+## Community & Contributing
+
+- **Bug Reports:** Open a [Bug Report](https://github.com/tshivaneshk/Moglog-Releases/issues/new?template=bug_report.yml)
+- **Feature Requests & Discussions:** Join [GitHub Discussions](https://github.com/tshivaneshk/Moglog-Releases/discussions)
+- **Contributing & Conduct:** See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 ---
 
 ## Legal & Attributions
 
-* This product uses the TMDB API but is not endorsed or certified by TMDB.
-* All show metadata, posters, and cast details are provided courtesy of [The Movie Database (TMDB)](https://www.themoviedb.org/).
-
----
+- Licensed under the **MIT License** — see [LICENSE](LICENSE).
+- This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 <p align="center">
-  Crafted by <strong>SKECH</strong> • Copyright © 2026 T Shivanesh Kumar. All rights reserved.
+  Crafted by <strong>SKECH</strong> • Copyright © 2026 T Shivanesh Kumar.
 </p>

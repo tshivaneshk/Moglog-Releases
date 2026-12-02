@@ -1,0 +1,56 @@
+name: Bug Report
+description: Report a bug or crash in an official Moglog release
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with **Moglog**!
+        **Found a security vulnerability?** Please do not post it publicly — use [Security Advisories](https://github.com/tshivaneshk/moglog-flutter/security/advisories/new) instead.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android (APK)
+        - iOS / iPhone (IPA)
+        - Moglog Web (PWA)
+        - Moglog Companion Browser Extension
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Moglog Version & Device / OS
+      placeholder: "e.g., Moglog v3.2.0 on Android 15 (Samsung S24)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: Clear description of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Moglog
+        2. Tap '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
