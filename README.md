@@ -17,7 +17,6 @@
 
 <p align="center">
   <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://moglog-instructions.vercel.app/api/badge" height="28" alt="Total Downloads" /></a>&nbsp;
-  <a href="https://github.com/sponsors/tshivaneshk"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat-square&amp;logo=githubsponsors&amp;logoColor=white" height="28" alt="GitHub Sponsors" /></a>&nbsp;
   <a href="https://buymeacoffee.com/tshivaneshk"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=black" height="28" alt="Buy Me a Coffee" /></a>
 </p>
 
@@ -76,13 +75,11 @@ Full visual walkthrough: [moglog-instructions.vercel.app/obtain-api-key](https:/
 
 ---
 
-## Support & Sponsor
+## Support
 
 Moglog is built and maintained independently as a **100% free, ad-free, open-source project**. If Moglog has been useful to you, you can support ongoing development:
 
-- **GitHub Sponsors:** [github.com/sponsors/tshivaneshk](https://github.com/sponsors/tshivaneshk)
 - **Buy Me a Coffee:** [buymeacoffee.com/tshivaneshk](https://buymeacoffee.com/tshivaneshk)
-- **Ko-fi:** [ko-fi.com/tshivaneshk](https://ko-fi.com/tshivaneshk)
 
 ---
 

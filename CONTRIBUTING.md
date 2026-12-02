@@ -11,6 +11,6 @@ This repository (`Moglog-Releases`) hosts official signed **Android APK** & **iO
 3. **Contribute Code:**
    - **Android & iOS App (Flutter):** Submit pull requests to [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (see its `CONTRIBUTING.md`).
    - **Web App & Browser Extension:** Submit pull requests to [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web).
-4. **Support Development:** Star the repositories, share Moglog with friends, or sponsor development via [GitHub Sponsors](https://github.com/sponsors/tshivaneshk) or [Buy Me a Coffee](https://buymeacoffee.com/tshivaneshk).
+4. **Support Development:** Star the repositories, share Moglog with friends, or support development via [Buy Me a Coffee](https://buymeacoffee.com/tshivaneshk).
 
 Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
