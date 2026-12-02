@@ -30,7 +30,8 @@
 | **iPhone / iPad (IPA)** | Download `Moglog-v3.2.0.ipa` or add AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
 | **Web Companion (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
 | **Browser Auto-Tracker** | [Moglog Companion MV3 Extension](https://github.com/tshivaneshk/moglog-web/tree/main/extension) |
-| **Open-Source Mobile Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) |
+| **Open-Source Mobile Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (MIT) |
+| **Open-Source Web &amp; Extension** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (MIT) |
 | **Documentation & Guides** | [moglog-instructions.vercel.app](https://moglog-instructions.vercel.app) |
 
 ---
