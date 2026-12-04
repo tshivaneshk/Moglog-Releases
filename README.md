@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>A fast, private, open-source TV show, K-drama &amp; anime tracker for Android, iOS, and Web.</strong>
+  <strong>A fast, private TV show, K-drama &amp; anime tracker for Android, iOS, and Web.</strong>
 </p>
 
 <p align="center">
@@ -30,8 +30,8 @@
 | **iPhone / iPad (IPA)** | Download `Moglog-v3.2.0.ipa` or add AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
 | **Web Companion (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
 | **Browser Auto-Tracker** | [Moglog Companion MV3 Extension](https://github.com/tshivaneshk/moglog-web/tree/main/extension) |
-| **Open-Source Mobile Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (MIT) |
-| **Open-Source Web &amp; Extension** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (MIT) |
+| **Mobile Source Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (MIT) |
+| **Web &amp; Extension Code** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (MIT) |
 | **Documentation & Guides** | [moglog-instructions.vercel.app](https://moglog-instructions.vercel.app) |
 
 ---
@@ -71,14 +71,14 @@ Full visual walkthrough: [moglog-instructions.vercel.app/obtain-api-key](https:/
 
 ## Security & Verification
 
-- **Zero Telemetry & Open Source:** Inspect the full mobile source code in [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter).
+- **Zero Telemetry & Public Source:** Inspect the full mobile source code in [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter).
 - **Verify Downloads & Report Vulnerabilities:** See [SECURITY.md](SECURITY.md) for SHA-256 checksum verification instructions and private security disclosure links.
 
 ---
 
 ## Support
 
-Moglog is built and maintained independently as a **100% free, ad-free, open-source project**. If Moglog has been useful to you, you can support ongoing development:
+Moglog is built and maintained independently as a **100% free, ad-free project**. If Moglog has been useful to you, you can support ongoing development:
 
 - **Buy Me a Coffee:** [buymeacoffee.com/tshivaneshk](https://buymeacoffee.com/tshivaneshk)
 
