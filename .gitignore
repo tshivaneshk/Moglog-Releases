@@ -1,6 +1,7 @@
 # Compiled binary packages (releases are uploaded via GitHub Releases, not git commit)
 *.apk
 *.aab
+*.ipa
 
 # Keys and credentials
 *.jks
