@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-3DDC84?style=flat-square" alt="Platforms" />&nbsp;
   <a href="https://github.com/tshivaneshk/Moglog-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/tshivaneshk/Moglog-Releases?style=flat-square&amp;color=2ECC71&amp;label=Download" alt="Latest Release" /></a>&nbsp;
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT" /></a>&nbsp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Moglog%20Public%20Source%201.0-blue?style=flat-square" alt="License: Moglog Public Source License 1.0" /></a>&nbsp;
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-Policy-2E7D52?style=flat-square" alt="Security Policy" /></a>
 </p>
 
@@ -30,8 +30,8 @@
 | **iPhone / iPad (IPA)** | Download `Moglog-v3.2.0.ipa` or add AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
 | **Web Companion (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
 | **Browser Auto-Tracker** | [Moglog Companion MV3 Extension](https://github.com/tshivaneshk/moglog-web/tree/main/extension) |
-| **Mobile Source Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (MIT) |
-| **Web &amp; Extension Code** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (MIT) |
+| **Mobile Source Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (Moglog Public Source License 1.0) |
+| **Web &amp; Extension Code** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (Moglog Public Source License 1.0) |
 | **Documentation & Guides** | [moglog-instructions.vercel.app](https://moglog-instructions.vercel.app) |
 
 ---
@@ -86,6 +86,7 @@ Moglog is built and maintained independently as a **100% free, ad-free project**
 
 ## Community & Contributing
 
+Moglog’s source is publicly viewable on GitHub under the Moglog Public Source License. Bug reports, feature suggestions, and pull requests are welcome.
 - **Bug Reports:** Open a [Bug Report](https://github.com/tshivaneshk/Moglog-Releases/issues/new?template=bug_report.yml)
 - **Feature Requests & Discussions:** Join [GitHub Discussions](https://github.com/tshivaneshk/Moglog-Releases/discussions)
 - **Contributing & Conduct:** See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
@@ -94,7 +95,7 @@ Moglog is built and maintained independently as a **100% free, ad-free project**
 
 ## Legal & Attributions
 
-- Licensed under the **MIT License** — see [LICENSE](LICENSE).
+- Licensed under the **Moglog Public Source License 1.0** — see [LICENSE](LICENSE). Earlier versions distributed under the MIT License retain their previously granted MIT permissions.
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 <p align="center">
