@@ -25,9 +25,9 @@
 
 | Platform | How to Get It |
 | --- | --- |
-| **Android (APK)** | Download `Moglog-v3.2.0.apk` from [Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest) |
-| **iPhone / iPad (IPA)** | Download `Moglog-v3.2.0.ipa` or add AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
-| **Web Companion (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
+| **Android (APK)** | Download `Moglog-v3.2.3.apk` from [Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest) |
+| **iOS (IPA)** | Download `Moglog-v3.2.3.ipa` or add the AltStore source via [iOS Install Guide](https://moglog-instructions.vercel.app/ios-install) |
+| **Web App (PWA)** | Use instantly at [moglog-web.vercel.app](https://moglog-web.vercel.app) |
 | **Browser Auto-Tracker** | [Moglog Companion MV3 Extension](https://github.com/tshivaneshk/moglog-web/tree/main/extension) |
 | **Mobile Source Code** | [`tshivaneshk/moglog-flutter`](https://github.com/tshivaneshk/moglog-flutter) (MIT License) |
 | **Web &amp; Extension Code** | [`tshivaneshk/moglog-web`](https://github.com/tshivaneshk/moglog-web) (MIT License) |
@@ -38,33 +38,25 @@
 ## Download & Installation
 
 1. Navigate to the **[Latest Release](https://github.com/tshivaneshk/Moglog-Releases/releases/latest)** page.
-2. Under **Assets**, download **`Moglog-v3.2.0.apk`** (Android) or **`Moglog-v3.2.0.ipa`** (iPhone via AltStore / SideStore).
+2. Under **Assets**, download **`Moglog-v3.2.3.apk`** (Android) or **`Moglog-v3.2.3.ipa`** (iOS via AltStore / SideStore).
 3. **Android:** Open the downloaded APK on your device to install *(grant permission to "Install unknown apps" if prompted)*.
-4. **iPhone:** Install via AltStore, SideStore, or Sideloadly, or add the auto-updating AltStore source at [`moglog-instructions.vercel.app/ios-install`](https://moglog-instructions.vercel.app/ios-install).
+4. **iOS:** Install via AltStore, SideStore, or iLoader using [`moglog-instructions.vercel.app/ios-install`](https://moglog-instructions.vercel.app/ios-install).
 
 ---
 
 ## Key Features
 
-- **120 Hz Fluid UI & Adaptive Layouts:** OLED dark mode, crisp paper light mode, dynamic poster ambient tinting, and responsive layouts.
+- **Fluid Draggable Navigation & Adaptive Themes:** Slide or tap across the bottom navigation bar and status bar with smooth haptic feedback, OLED dark mode, crisp light mode, and dynamic poster tinting.
 - **Custom Collection Shelves & Top 4 Favorites:** Organize titles into custom shelves (*Comfort Shows*, *Weekend Binge*) and highlight your all-time Top 4 on your profile pass.
-- **Moglog Wrapped & Binge Analytics:** Comprehensive watch statistics, episode air-date schedules, and estimated completion times.
-- **Watch Circle & Bidirectional Cloud Sync:** Connect with friends via private invite codes, compare taste compatibility, and sync seamlessly across Android, iPhone, and Web.
-- **Offline-First Security:** 256-bit AES SQLCipher local encryption, hardware-backed credential storage, password-protected `.moglog` encrypted backups (`PBKDF2` + `AES-256-GCM`), and zero ad/tracker SDKs.
+- **Moglog Wrapped & Watch Analytics:** Watch statistics, episode air-date schedules, and estimated completion times.
+- **Watch Circle & Cross-Device Cloud Sync:** Connect with friends via private invite codes, compare taste compatibility, and sync seamlessly across Android, iOS, and Web.
+- **Local-First Privacy:** Protected on-device storage, password-protected `.moglog` backups, and zero ad or tracker SDKs.
 
 ---
 
-## TMDB API Key Setup
+## Ready Out of the Box
 
-Moglog is free, private, and ad-free. It connects directly to The Movie Database (TMDB) using your personal free API key:
-
-1. **Sign Up / Log In:** Visit [themoviedb.org](https://www.themoviedb.org/) and create a free account.
-2. **Access API Settings:** Click your profile icon -> **Settings** -> **API**.
-3. **Generate Key:** Click **Create** -> **Developer** -> accept terms and fill in basic details *(e.g. App Name: `Moglog`, Type: `Personal`)*.
-4. **Copy Credentials:** Copy your **API Read Access Token** or **API Key (v3)**.
-5. **Configure Moglog:** Open the app, paste the key when prompted, and tap **Save**.
-
-Full visual walkthrough: [moglog-instructions.vercel.app/obtain-api-key](https://moglog-instructions.vercel.app/obtain-api-key).
+Starting with **v3.2.3**, Moglog works right away on Android, iOS, and Web — **no API key or account setup required**. Show search, posters, episode lists, and streaming links load automatically over a secure connection, and Moglog remains **100% free and ad-free**.
 
 ---
 
